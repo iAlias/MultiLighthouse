@@ -8,6 +8,8 @@
 [![Database](https://img.shields.io/badge/database-SQLite%20%2B%20Prisma-2d3748)](https://www.prisma.io/)
 [![Licenza](https://img.shields.io/badge/licenza-MIT-green)](LICENSE)
 
+[![Offrimi un caffè](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇬🇧 [Read in English](README.md)
 
 Multi Lighthouse Analyzer è un'applicazione web self-hosted che mette in coda
